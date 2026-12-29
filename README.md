@@ -4,9 +4,71 @@
 
 Dashboard qui compare Microsoft et Tesla au S&P 500 sur un an.
 
+> Outil pédagogique d'analyse descriptive. Ce n'est pas un conseil en investissement.
+
 ## Équipe
 
-Teri, Alexandra, Yann, Timothé
+| Membre | Rôle principal |
+|---|---|
+| Teri (@terxchea) | Dépôt, CI, rendements et base 100 |
+| Alexandra (@alex-dif) | Données et README |
+| Yann (@yann160905) | Données d'exemple, alignement, comparaison |
+| Timothé (@timothe28) | Dashboard et scripts Linux |
+
+## Installation
+
+Il faut Python 3.12 ou plus.
+
+Linux :
+
+```bash
+git clone https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND.git
+cd PROJET_GIT_PYTHON_CCCND
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements-dev.txt
+```
+
+Windows (PowerShell) :
+
+```powershell
+git clone https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND.git
+cd PROJET_GIT_PYTHON_CCCND
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements-dev.txt
+```
+
+## Tests et qualité
+
+```bash
+ruff check .
+ruff format --check .
+pytest -q
+```
+
+Les tests fonctionnent sans internet.
+
+## Données
+
+- Source : Yahoo Finance, avec la bibliothèque `yfinance`.
+- Séries : S&P 500 (`^GSPC`), Microsoft (`MSFT`), Tesla (`TSLA`).
+- Période : du 24/12/2025 au 24/12/2026, en quotidien.
+- Prix : clôture ajustée (`auto_adjust=True`).
+
+Afficher les dernières valeurs :
+
+```bash
+python -c "from src.data.loader import load_prices; print(load_prices().tail())"
+```
+
+## Limites
+
+- Le S&P 500 est un indice de prix, sans dividendes. La comparaison avantage légèrement Microsoft.
+- Le téléchargement demande une connexion internet.
+
+## État du projet
+
+Le dashboard et les données d'exemple sont en cours de développement.
 
 ## Documentation
 
