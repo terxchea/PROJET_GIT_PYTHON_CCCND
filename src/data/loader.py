@@ -14,6 +14,7 @@ def download_prices() -> pd.DataFrame:
         TICKERS, start=START, end=END, auto_adjust=True, progress=False, threads=False
     )
 
+
 def normalize(raw: pd.DataFrame) -> pd.DataFrame:
     """Garde les prix de clôture : une date par ligne, une colonne par ticker."""
     if raw.empty:
