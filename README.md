@@ -24,8 +24,7 @@ Linux :
 ```bash
 git clone https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND.git
 cd PROJET_GIT_PYTHON_CCCND
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements-dev.txt
+./scripts/setup.sh
 ```
 
 Windows (PowerShell) :
@@ -38,7 +37,34 @@ python -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
+## Lancer le dashboard
+
+Linux :
+
+```bash
+./scripts/run_app.sh
+```
+
+Windows (PowerShell, venv activé) :
+
+```powershell
+python -m src.app.main
+```
+
+Puis ouvrir http://127.0.0.1:8050. `Ctrl+C` pour arrêter.
+
+![Capture du dashboard](docs/screenshots/dashboard.png)
+
+## Calculs
+
+- Rendement journalier : `P_t / P_(t-1) - 1` (non affiché)
+- Performance cumulée : `P_fin / P_début - 1`, en %
+- Base 100 : `100 × P_t / P_début`
+- Écart à l'indice : performance de l'action moins celle du S&P 500, en points de pourcentage
+
 ## Tests et qualité
+
+Avec le venv activé (Linux : `source .venv/bin/activate`) :
 
 ```bash
 ruff check .
@@ -77,10 +103,6 @@ Les week-ends et jours fériés ne sont pas remplis. La comparaison garde unique
 
 - Le S&P 500 est un indice de prix, sans dividendes. La comparaison avantage légèrement Microsoft.
 - Le téléchargement demande une connexion internet.
-
-## État du projet
-
-Le dashboard est en cours de développement.
 
 ## Versions
 
