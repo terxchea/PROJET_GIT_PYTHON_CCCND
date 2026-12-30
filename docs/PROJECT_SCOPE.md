@@ -1,10 +1,8 @@
 # MarketPulse : cahier des charges initial
 
-> **Statut : BROUILLON, à valider par l'instructeur avant tout développement.**
-
 | Champ | Valeur |
 |---|---|
-| Version du cadrage | 0.1 (brouillon) |
+| Version du cadrage | 0.1 |
 | Date de rédaction | 27/12/2026 |
 | Date de remise | 30/12/2026 |
 
@@ -156,7 +154,7 @@ Répartition :
 git clone https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND.git && cd PROJET_GIT_PYTHON_CCCND
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/fetch_data.py          # optionnel : télécharge les données LIVE
+données LIVE
 python -m src.app.main                # lance le dashboard sur http://127.0.0.1:8050
 ```
 
