@@ -125,3 +125,17 @@ Les changements sont listés dans [CHANGELOG.md](CHANGELOG.md). Pour publier : o
 ## Documentation
 
 - [Cahier des charges](docs/PROJECT_SCOPE.md)
+- [Issues](https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND/issues?q=is%3Aissue)
+- [Pull requests](https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND/pulls?q=is%3Apr)
+
+## Qui a fait quoi
+
+| Partie | Développé par | PR | Mergé par |
+|---|---|---|---|
+| Ruff, pytest, CI, rendements et base 100 | Teri | #22, #23, #25 | Alexandra |
+| Cahier des charges | Teri | #24 | Alexandra |
+| Données Yahoo, README, messages | Alexandra | #26, #27, #28 | Teri |
+| Données d'exemple, alignement, comparaison, release | Yann | #29 à #33 | Yann |
+| Plan B si Yahoo est en panne | Alexandra | #34 | Yann |
+| Dashboard, scripts Linux, version | Timothé | #35 à #39 | Yann |
+| README, mode hors ligne | Alexandra | #40 | Timothé |
