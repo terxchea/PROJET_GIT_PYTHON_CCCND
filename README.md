@@ -68,7 +68,17 @@ python -c "from src.data.loader import load_prices; print(load_prices().tail())"
 
 ## État du projet
 
-Le dashboard et les données d'exemple sont en cours de développement.
+Le dashboard est en cours de développement.
+
+## Versions
+
+Le projet suit SemVer : `MAJEUR.MINEUR.CORRECTIF`.
+
+- MAJEUR : changement incompatible avec la version précédente
+- MINEUR : nouvelle fonctionnalité compatible
+- CORRECTIF : correction de bug
+
+Les changements sont listés dans [CHANGELOG.md](CHANGELOG.md). Pour publier : onglet **Actions > Release > Run workflow**, branche `main`.
 
 ## Documentation
 
