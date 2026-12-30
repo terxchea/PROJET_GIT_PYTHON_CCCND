@@ -2,7 +2,7 @@
 
 Le projet suit le versionnement sémantique (SemVer).
 
-## [0.1.0] - 30/12/2026
+## [1.0.0] - 30/12/2026
 
 ### Ajouté
 - Téléchargement des prix depuis Yahoo Finance
@@ -11,3 +11,5 @@ Le projet suit le versionnement sémantique (SemVer).
 - Rendements, performance cumulée et base 100
 - Comparaison de Microsoft et Tesla au S&P 500
 - Intégration continue (Ruff et pytest)
+- Dashboard Dash (graphique, cartes KPI, filtres)
+- Scripts Linux

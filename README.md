@@ -106,7 +106,7 @@ Les week-ends et jours fériés ne sont pas remplis. La comparaison garde unique
 
 ## Versions
 
-Version rendue : `0.1.0`.
+Version rendue : `1.0.0`.
 
 Le projet suit SemVer : `MAJEUR.MINEUR.CORRECTIF`.
 
