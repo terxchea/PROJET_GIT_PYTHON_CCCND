@@ -61,6 +61,18 @@ Afficher les dernières valeurs :
 python -c "from src.data.loader import load_prices; print(load_prices().tail())"
 ```
 
+## Données d'exemple
+
+`data/sample/prices.csv` contient un an de prix, lisible sans internet :
+
+```bash
+python -c "import pandas as pd; print(pd.read_csv('data/sample/prices.csv', index_col='date', parse_dates=True).tail())"
+```
+
+## Jours manquants
+
+Les week-ends et jours fériés ne sont pas remplis. La comparaison garde uniquement les dates où les trois séries ont une valeur, sans interpolation.
+
 ## Limites
 
 - Le S&P 500 est un indice de prix, sans dividendes. La comparaison avantage légèrement Microsoft.
@@ -71,6 +83,8 @@ python -c "from src.data.loader import load_prices; print(load_prices().tail())"
 Le dashboard est en cours de développement.
 
 ## Versions
+
+Version rendue : `0.1.0`.
 
 Le projet suit SemVer : `MAJEUR.MINEUR.CORRECTIF`.
 
