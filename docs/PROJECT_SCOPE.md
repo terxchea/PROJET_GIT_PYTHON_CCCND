@@ -154,7 +154,6 @@ Répartition :
 git clone https://github.com/terxchea/PROJET_GIT_PYTHON_CCCND.git && cd PROJET_GIT_PYTHON_CCCND
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-données LIVE
 python -m src.app.main                # lance le dashboard sur http://127.0.0.1:8050
 ```
 
