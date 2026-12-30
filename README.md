@@ -99,10 +99,16 @@ python -c "import pandas as pd; print(pd.read_csv('data/sample/prices.csv', inde
 
 Les week-ends et jours fériés ne sont pas remplis. La comparaison garde uniquement les dates où les trois séries ont une valeur, sans interpolation.
 
+## Sans internet et messages d'erreur
+
+Si Yahoo Finance ne répond pas, le dashboard utilise `data/sample/prices.csv`. La source affichée passe de **LIVE** à **ÉCHANTILLON**, avec un message qui explique pourquoi.
+
+Il faut au moins 200 jours communs aux trois séries. Sinon, les données sont refusées.
+
 ## Limites
 
 - Le S&P 500 est un indice de prix, sans dividendes. La comparaison avantage légèrement Microsoft.
-- Le téléchargement demande une connexion internet.
+- Les données en direct demandent une connexion internet.
 
 ## Versions
 
