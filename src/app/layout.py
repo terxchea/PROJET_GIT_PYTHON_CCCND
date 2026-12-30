@@ -3,7 +3,9 @@
 import plotly.express as px
 from dash import dcc, html
 
+from src.analytics.compare import summary_table
 from src.analytics.metrics import rebase_100
+from src.app.components import kpi_cards
 
 
 def make_figure(df, title):
@@ -17,7 +19,7 @@ def error_layout(message):
 
 
 def main_layout(prices, source, message, dropped_dates):
-    """Page avec l'en-tête et le graphique."""
+    """Page avec l'en-tête, le graphique et les cartes."""
     start, end = prices.index.min(), prices.index.max()
     return html.Div(
         [
@@ -27,6 +29,11 @@ def main_layout(prices, source, message, dropped_dates):
             html.P(f"Données quotidiennes du {start:%d/%m/%Y} au {end:%d/%m/%Y}, base 100 et %"),
             html.P(message),
             dcc.Graph(id="chart", figure=make_figure(rebase_100(prices), "Base 100")),
+            html.Div(
+                kpi_cards(summary_table(prices)),
+                id="cards",
+                style={"display": "flex", "gap": "10px"},
+            ),
             html.P(f"Dates écartées : {dropped_dates}"),
             html.P("Le S&P 500 est sans dividendes. Ce n'est pas un conseil en investissement."),
         ],
