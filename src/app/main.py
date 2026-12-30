@@ -3,6 +3,7 @@
 from dash import Dash
 
 from src.analytics.align import align_series
+from src.app.callbacks import add_callbacks
 from src.app.layout import error_layout, main_layout
 from src.data.source import get_data
 
@@ -17,6 +18,7 @@ def create_app() -> Dash:
 
     prices, report = align_series(prices)
     app.layout = main_layout(prices, source, message, report["dropped_dates"])
+    add_callbacks(app, prices)
     return app
 
 
